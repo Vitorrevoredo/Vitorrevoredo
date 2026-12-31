@@ -1,28 +1,23 @@
-## 📌 Sobre mim
+# Vitor Revoredo
 
-👋 Olá! Eu sou Vitor Revoredo, sou estudante de **Análise e Desenvolvimento de Sistemas** no IFPE. Tenho experiência prática com **engenharia de dados na nuvem**, **automação de processos** e **desenvolvimento de aplicações**, além de uma base sólida em **vendas e atendimento ao cliente** que fortalece minha comunicação e trabalho em equipe.
+**Analista SAP ABAP & Dados | SAP FI, CO, SD e MM | Python, SQL e AWS**
 
-## 🧰 Tecnologias mais que uso
+Trabalho com sustentação e evolução de SAP S/4HANA em operação corporativa, atendendo processos de MM, FI/GL, AP, SD e CO. No dia a dia, desenvolvo em ABAP, crio CDS Views e serviços OData, trabalho com BAdIs e BAPIs e faço integrações via APIs RESTful, principalmente em rotinas com dados fiscais e financeiros.
 
-- **Linguagens:** Python, Java, SQL, JavaScript, HTML, CSS
-- **Cloud & Dados:** AWS (Lambda, Glue, Athena, QuickSight, EMR), Spark, Step Functions
-- **Banco de Dados:** MySQL, PostgreSQL, MongoDB
-- **Ferramentas:** Git, GitHub, Postman, REST APIs, Linux
-- **Outros:** Power BI, Mongoose, Node.js, Express
+Também atuo com engenharia de dados usando Python, SQL, Spark/PySpark e Airflow, com pipelines ETL/ELT em AWS e Azure e relatórios no Power BI. Tenho usado IA generativa aplicada ao trabalho, com Claude API, Gemini Enterprise e MCP.
 
-## 📈 GitHub Stats
-<div>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Vitorrevoredo&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vitorrevoredo&layout=compact&theme=tokyonight" />
-</div>
+## Stack
 
-## 🌐 Vamos nos conectar?
+- **SAP:** ABAP, S/4HANA, FI, CO, SD, MM, CDS Views, OData
+- **Dados:** Python, SQL, Spark/PySpark, Airflow, ETL/ELT, Power BI
+- **Cloud:** AWS (Glue, Lambda, S3, Athena, EMR), Azure
+- **Desenvolvimento:** APIs RESTful, Java, Node.js, Git, Docker
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitor-revoredo-35897526b/)
-[![Gmail](https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaovitorderevoredo@gmail.com)
+## Projetos em destaque
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RikeGIT/RikeGIT/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RikeGIT/RikeGIT/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/RikeGIT/RikeGIT/output/github-contribution-grid-snake.svg">
-</picture>
+- [Aws-data-lakehouse](https://github.com/Vitorrevoredo/Aws-data-lakehouse) — Lakehouse em camadas na AWS com S3, Lambda e PySpark, dados em Parquet modelados em Star Schema, consultas no Athena e visualização no QuickSight.
+- [CinePredict](https://github.com/Vitorrevoredo/cinepredict) — Machine learning com Python e Flask para analisar filmes: base com 3.211 títulos do TMDB e modelo SVM com ROC-AUC de 0,69.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/vitor-revoredo)
