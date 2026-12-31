@@ -1,6 +1,6 @@
 # Vitor Revoredo
 
-**Analista SAP | SAP FI, CO, SD e MM | Python, SQL e AWS**
+**Analista SAP | Python, SQL e AWS**
 
 Trabalho com sustentação e evolução de SAP S/4HANA em operação corporativa, atendendo processos de MM, FI/GL, AP, SD e CO. No dia a dia, desenvolvo em ABAP, crio CDS Views e serviços OData, trabalho com BAdIs e BAPIs e faço integrações via APIs RESTful, principalmente em rotinas com dados fiscais e financeiros.
 
